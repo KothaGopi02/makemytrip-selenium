@@ -10,7 +10,6 @@ import io.cucumber.testng.CucumberOptions;
         glue = {
                 "stepdefinitions"   // steps + hooks package
         },
-        tags="@trains",
         plugin = {
                 "pretty",
                 "html:target/cucumber-reports/cucumber.html",
